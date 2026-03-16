@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Murder Mystery Town</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="menu">
+
+<h1>Murder Mystery Town</h1>
+
+<button onclick="newGame()">New Game</button>
+
+<h3>Save Files</h3>
+
+<button onclick="loadGame(1)">Save Slot 1</button>
+<button onclick="loadGame(2)">Save Slot 2</button>
+<button onclick="loadGame(3)">Save Slot 3</button>
+
+</div>
+
+<div id="gameUI" style="display:none">
+
+<div id="dialogueBox"></div>
+
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<script src="saveSystem.js"></script>
+<script src="ai.js"></script>
+<script src="game.js"></script>
+
+</body>
+
+</html>
